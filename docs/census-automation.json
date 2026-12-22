@@ -1,20 +1,14 @@
 {
   "published": {
     "blocks": 1103,
-    "serials": 160609,
-    "students": 158571,
-    "measuredAt": "2026-09-29",
-    "checkedAt": "2026-12-21"
+    "serials": 22122,
+    "students": 22029,
+    "measuredAt": "2026-12-22",
+    "checkedAt": "2026-12-22"
   },
-  "lastCheckAt": "2026-12-21T09:36:03.136Z",
-  "checks": 82,
+  "lastCheckAt": "2026-12-22T10:07:52.676Z",
+  "checks": 83,
   "history": [
-    {
-      "at": "2026-11-21T10:15:13.301Z",
-      "verified": 1103,
-      "changed": 0,
-      "crawl": "success"
-    },
     {
       "at": "2026-11-22T10:12:44.591Z",
       "verified": 1103,
@@ -187,6 +181,12 @@
       "at": "2026-12-21T09:36:03.136Z",
       "verified": 1103,
       "changed": 0,
+      "crawl": "success"
+    },
+    {
+      "at": "2026-12-22T10:07:52.676Z",
+      "verified": 111,
+      "changed": 992,
       "crawl": "success"
     }
   ]
