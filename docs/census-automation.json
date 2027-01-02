@@ -4,17 +4,11 @@
     "serials": 160609,
     "students": 158571,
     "measuredAt": "2026-12-24",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
-  "lastCheckAt": "2027-01-01T10:14:49.449Z",
-  "checks": 93,
+  "lastCheckAt": "2027-01-02T09:39:40.041Z",
+  "checks": 94,
   "history": [
-    {
-      "at": "2026-12-03T00:59:49.516Z",
-      "verified": 1103,
-      "changed": 0,
-      "crawl": "success"
-    },
     {
       "at": "2026-12-04T03:37:44.049Z",
       "verified": 1103,
@@ -185,6 +179,12 @@
     },
     {
       "at": "2027-01-01T10:14:49.449Z",
+      "verified": 1103,
+      "changed": 0,
+      "crawl": "success"
+    },
+    {
+      "at": "2027-01-02T09:39:40.041Z",
       "verified": 1103,
       "changed": 0,
       "crawl": "success"
